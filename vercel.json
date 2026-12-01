@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/south", "destination": "/south-maui.html", "permanent": false },
+    { "source": "/west", "destination": "/west-maui.html", "permanent": false },
+    { "source": "/central", "destination": "/central-maui.html", "permanent": false }
+  ]
+}
