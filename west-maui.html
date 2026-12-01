@@ -4,57 +4,107 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>West Maui Buyer's Guide | Benjamin Finnerty, REALTOR®</title>
-<meta name="description" content="Free West Maui buyer's guide covering neighborhoods from Kāʻanapali to Kapalua, costs beyond the price, and questions to ask before you buy. From Benjamin Finnerty, REALTOR®.">
+<meta name="description" content="Free West Maui buyer's guide covering neighborhoods from Lahaina to Kapalua, costs beyond the price, and questions to ask before you buy. From Benjamin Finnerty, REALTOR®.">
 <link rel="canonical" href="https://guides.mauilivingguide.com/west-maui.html">
+<meta property="og:title" content="West Maui Buyer's Guide | Benjamin Finnerty, REALTOR®">
+<meta property="og:description" content="Free West Maui buyer's guide covering neighborhoods from Lahaina to Kapalua, costs beyond the price, and questions to ask before you buy. From Benjamin Finnerty, REALTOR®.">
+<meta property="og:url" content="https://guides.mauilivingguide.com/west-maui.html">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arapey&amp;family=Karla:wght@400;700&amp;display=swap">
 <style>
-body{font-family:system-ui,sans-serif;margin:0;color:#222;line-height:1.6}
-main{max-width:720px;margin:0 auto;padding:24px}
-h1{font-size:2rem;line-height:1.2}
-.box{background:#f4f7f9;border-radius:8px;padding:20px;margin:24px 0}
-input{width:100%;padding:10px;margin:6px 0 14px;box-sizing:border-box;font-size:1rem}
-button{background:#0b6e8a;color:#fff;border:0;padding:12px 20px;font-size:1rem;border-radius:6px;cursor:pointer}
-.video{position:relative;padding-bottom:56.25%;height:0;margin:24px 0}
-.video iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
-footer{font-size:.85rem;color:#555;border-top:1px solid #ddd;margin-top:40px;padding-top:16px}
+:root{
+/* Layout: signup beside the headline over each coast's own horizon; everything after it stays quiet. */
+--ink:#12343c;--muted:#48636a;--paper:#fff;--mist:#eef5f5;--line:#cfdfe1;--sea:#376e7b;--deep:#174b57;--coral:#b8452a;
+--display:"Arapey",Georgia,"Times New Roman",serif;--body:"Karla",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:var(--sea);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:24px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.5rem,5.4vw,4.1rem)}
+h2{font-size:clamp(1.8rem,3vw,2.4rem)}
+h3{font-size:1.6rem}
+p{margin:0;max-width:62ch}
+.top{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:22px}
+.top a{color:var(--ink);text-decoration:none}
+.top .name{font-family:var(--display);font-size:1.35rem}
+.top a:hover{text-decoration:underline}
+.hero{position:relative;overflow:hidden}
+.hero.south{background:linear-gradient(#e9f1f0 0,#fbe3d4 75%)}
+.hero.west{background:linear-gradient(#dff0f2 0,#f2f8f5 75%)}
+.hero.central{background:linear-gradient(#e2eeec 0,#f5f4e8 75%)}
+.scene{position:absolute;inset:auto 0 0;width:100%;height:270px;display:block}
+.heroin{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:start;padding-block:36px 72px}
+.intro{display:grid;gap:20px;padding-bottom:230px}
+.intro p{font-size:1.2rem;line-height:1.55;max-width:46ch}
+.card{background:var(--paper);border-radius:6px;padding:30px;box-shadow:0 20px 50px rgba(18,52,60,.2)}
+form{display:grid;gap:16px;margin-top:18px}
+label{display:grid;gap:5px;font-weight:700;font-size:.95rem}
+input{width:100%;font:inherit;font-weight:400;font-size:1rem;color:var(--ink);padding:12px;border:1px solid #84a0a6;border-radius:4px;background:#fff}
+button{font:700 1.05rem var(--body);color:#fff;background:var(--coral);border:0;border-radius:4px;padding:15px 20px;cursor:pointer}
+button:hover{background:#98371f}
+.band{padding-block:72px}
+.mist{background:var(--mist)}
+.split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px 64px}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:18px 0;border-top:1px solid var(--line);font-size:1.15rem;line-height:1.45}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.stack{display:grid;gap:16px;align-content:start}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:28px}
+.area{display:flex;flex-direction:column;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
+.area .pic{position:relative;height:170px}
+.area .pic.south{background:#fbe3d4}.area .pic.west{background:#e4f2f3}.area .pic.central{background:#eef2e8}
+.area .scene{height:100%}
+.area .txt{display:grid;gap:8px;padding:22px 24px 26px;flex:1;align-content:start}
+.area .go{color:var(--coral);font-weight:700;align-self:end}
+.area:hover .go{text-decoration:underline}
+.video{position:relative;aspect-ratio:16/9;max-width:100%}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.person{font-size:1.1rem}
+footer{background:var(--deep);color:#dcebed;padding-block:40px;font-size:.95rem}
+footer a{color:#fff}
+footer p{max-width:none}
+@media (max-width:820px){
+.heroin{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:20px 150px}
+.intro{padding-bottom:0}.scene{height:210px}.card{padding:24px}
+.split{grid-template-columns:minmax(0,1fr)}.band{padding-block:52px}}
 </style>
 </head>
 <body>
 <main>
-<h1>West Maui Buyer's Guide: Neighborhoods, Costs, and Questions to Ask</h1>
-<p>If you're looking at homes or condos on the west side, this guide covers the neighborhoods from Kāʻanapali to Kapalua, the costs beyond the purchase price, and what to verify before you make an offer.</p>
-
-<div class="box">
-<h2>What's inside</h2>
-<ul>
-<li>How West Maui neighborhoods differ for buyers</li>
-<li>Closing costs, HOA fees, and what they cover</li>
-<li>Zoning and rental questions to ask before you buy</li>
-<li>A checklist for reviewing property and condo documents</li>
-</ul>
-</div>
-
-<h2>Get the guide</h2>
-<!-- Paste the form code from Mailchimp's West Maui signup form here.
-     Its tag, "West Maui buyer", is set in Mailchimp, not in this file. -->
-<form action="YOUR_WEST_MAUI_MAILCHIMP_ACTION_URL" method="post" target="_blank">
-<label>Name<input type="text" name="FNAME"></label>
-<label>Email<input type="email" name="EMAIL" required></label>
+<section class="hero west">
+<div class="wrap top"><a class="name" href="index.html">Maui Buyer's Guides</a><a href="tel:+18084819748">808-481-9748</a></div>
+<svg class="scene" viewBox="0 0 1600 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0,400 L0,209 L20,207 L40,204 L60,201 L80,197 L100,194 L120,191 L140,188 L160,186 L180,183 L200,180 L220,176 L240,171 L260,165 L280,158 L300,153 L320,158 L340,164 L360,169 L380,175 L400,180 L420,186 L440,190 L460,194 L480,197 L500,194 L520,190 L540,186 L560,182 L580,179 L600,176 L620,173 L640,170 L660,167 L680,163 L700,158 L720,152 L740,155 L760,157 L780,162 L800,166 L820,170 L840,175 L860,179 L880,184 L900,188 L920,191 L940,194 L960,196 L980,197 L1000,197 L1020,198 L1040,199 L1060,201 L1080,203 L1100,206 L1120,208 L1140,210 L1160,212 L1180,213 L1200,213 L1220,212 L1240,212 L1260,212 L1280,212 L1300,213 L1320,214 L1340,216 L1360,218 L1380,219 L1400,220 L1420,220 L1440,219 L1460,218 L1480,217 L1500,217 L1520,217 L1540,218 L1560,219 L1580,220 L1600,222 L1600,400 Z" fill="#a9cbd0"/><path d="M0,400 L0,223 L20,223 L40,223 L60,223 L80,223 L100,222 L120,221 L140,220 L160,218 L180,216 L200,213 L220,211 L240,208 L260,205 L280,202 L300,197 L320,192 L340,186 L360,177 L380,183 L400,190 L420,195 L440,199 L460,203 L480,207 L500,211 L520,214 L540,216 L560,219 L580,220 L600,221 L620,221 L640,222 L660,222 L680,222 L700,222 L720,223 L740,224 L760,225 L780,225 L800,225 L820,225 L840,224 L860,223 L880,222 L900,220 L920,219 L940,219 L960,218 L980,217 L1000,217 L1020,216 L1040,214 L1060,212 L1080,209 L1100,205 L1120,201 L1140,201 L1160,204 L1180,208 L1200,211 L1220,213 L1240,216 L1260,218 L1280,219 L1300,220 L1320,220 L1340,221 L1360,221 L1380,221 L1400,221 L1420,222 L1440,223 L1460,224 L1480,225 L1500,226 L1520,226 L1540,226 L1560,225 L1580,225 L1600,224 L1600,400 Z" fill="#86b4bd"/><rect y="222" width="1600" height="178" fill="#45a3ac"/><path d="M0,290 C360,268 700,322 1080,294 S1460,276 1600,298 V400 H0Z" fill="#2c8491"/><path d="M0,400 L0,369 L20,367 L40,366 L60,363 L80,360 L100,356 L120,350 L140,343 L160,336 L180,327 L200,319 L220,310 L240,302 L260,293 L280,302 L300,313 L320,322 L340,330 L360,336 L380,340 L400,345 L420,348 L440,352 L460,357 L480,362 L500,367 L520,372 L540,376 L560,374 L580,371 L600,366 L620,361 L640,356 L660,351 L680,346 L700,342 L720,339 L740,335 L760,330 L780,333 L800,339 L820,344 L840,348 L860,350 L880,353 L900,356 L920,360 L940,364 L960,368 L980,373 L1000,376 L1020,379 L1040,380 L1060,377 L1080,372 L1100,367 L1120,362 L1140,357 L1160,352 L1180,348 L1200,344 L1220,339 L1240,332 L1260,324 L1280,314 L1300,310 L1320,318 L1340,325 L1360,332 L1380,339 L1400,346 L1420,353 L1440,360 L1460,366 L1480,370 L1500,374 L1520,376 L1540,377 L1560,378 L1580,379 L1600,380 L1600,400 Z" fill="#174b57"/></svg>
+<div class="wrap heroin">
+<div class="intro"><h1>West Maui Buyer's Guide: Neighborhoods, Costs, and Questions to Ask</h1><p>If you're looking at homes or condos on the west side, this guide covers the neighborhoods from Lahaina to Kapalua, the costs beyond the purchase price, and what to verify before you make an offer.</p></div>
+<div class="card"><h2>Get the guide</h2>
+<form action="https://the808team.us6.list-manage.com/subscribe/post?u=eb25cd385457517c40d81724f&amp;id=d4091d825d&amp;f_id=0031f5e5f0" method="post" target="_blank">
+<input type="hidden" name="tags" value="4054095">
+<div aria-hidden="true" style="position:absolute;left:-5000px"><input type="text" name="b_eb25cd385457517c40d81724f_d4091d825d" tabindex="-1" value=""></div>
+<label>Email (required)<input type="email" name="EMAIL" id="email" autocomplete="email" required></label>
+<label>First name<input type="text" name="FNAME" id="fname" autocomplete="given-name"></label>
+<label>Phone (optional)<input type="tel" name="PHONE" id="phone" autocomplete="tel"></label>
 <button type="submit">Send me the guide</button>
 </form>
-
-<div class="video">
-<iframe src="https://www.youtube.com/embed/YOUR_WEST_MAUI_VIDEO_ID" title="West Maui buyer's guide video" allowfullscreen></iframe>
-</div>
-
-<h2>Keep reading</h2>
-<ul>
-<li><a href="https://mauilivingguide.com/">Maui Living Guide blog</a></li>
-<li><a href="https://benjamin.the808team.com/">Benjamin Finnerty's website</a></li>
-</ul>
-
-<footer>
-Benjamin Finnerty, REALTOR® Salesperson RS-83812, Keller Williams Realty Maui RB-21851 · 808-481-9748 · benjamin@the808team.com · Equal Housing Opportunity
-</footer>
+</div></div></section>
+<section class="band"><div class="wrap split"><h2>What's inside</h2>
+<ul class="list"><li>How West Maui neighborhoods differ for buyers</li><li>Closing costs, HOA fees, and what they cover</li><li>Zoning and rental questions to ask before you buy</li><li>A checklist for reviewing property and condo documents</li></ul></div></section>
+<!-- VIDEO SPOT: add once recorded. Remove these comment markers and paste the YouTube video ID.
+<section class="band"><div class="wrap"><div class="video"><iframe src="https://www.youtube.com/embed/YOUR_WEST_MAUI_VIDEO_ID" title="West Maui buyer's guide video" allowfullscreen></iframe></div></div></section>
+-->
+<section class="band mist"><div class="wrap split">
+<h2>Questions about a specific property?</h2>
+<div class="stack person">
+<p>Contact Benjamin Finnerty, REALTOR® Salesperson with Keller Williams Realty Maui.</p>
+<p>Call <a href="tel:+18084819748">808-481-9748</a> or email <a href="mailto:benjamin@the808team.com">benjamin@the808team.com</a>.</p>
+<p>Keep reading at <a href="https://benjamin.the808team.com/">Benjamin Finnerty's website</a>.</p>
+</div></div></section>
+<section class="band"><div class="wrap stack"><h2>Considering another part of Maui?</h2>
+<div class="areas"><a class="area" href="south-maui.html"><div class="pic south"><svg class="scene" viewBox="0 0 1600 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="800" cy="218" r="74" fill="#f9b08f"/><path d="M0,400 L0,227 L20,226 L40,225 L60,223 L80,221 L100,219 L120,217 L140,215 L160,213 L180,211 L200,209 L220,207 L240,204 L260,205 L280,208 L300,210 L320,209 L340,206 L360,202 L380,198 L400,203 L420,207 L440,210 L460,214 L480,217 L500,219 L520,220 L540,221 L560,221 L580,222 L600,223 L620,224 L640,225 L660,226 L680,228 L700,229 L720,230 L740,230 L760,230 L780,230 L800,229 L820,228 L840,227 L860,227 L880,227 L900,228 L920,228 L940,228 L960,228 L980,227 L1000,226 L1020,224 L1040,223 L1060,222 L1080,221 L1100,220 L1120,220 L1140,220 L1160,219 L1180,218 L1200,217 L1220,215 L1240,212 L1260,209 L1280,207 L1300,204 L1320,202 L1340,199 L1360,197 L1380,195 L1400,192 L1420,188 L1440,183 L1460,178 L1480,178 L1500,182 L1520,185 L1540,189 L1560,193 L1580,197 L1600,201 L1600,400 Z" fill="#b9a9a6"/><rect y="228" width="1600" height="172" fill="#4d93a0"/><rect x="740" y="240" width="120" height="4" rx="2" fill="#f9c7ae" opacity="0.75"/><rect x="724" y="255" width="152" height="4" rx="2" fill="#f9c7ae" opacity="0.66"/><rect x="708" y="270" width="184" height="4" rx="2" fill="#f9c7ae" opacity="0.57"/><rect x="692" y="285" width="216" height="4" rx="2" fill="#f9c7ae" opacity="0.48"/><rect x="676" y="300" width="248" height="4" rx="2" fill="#f9c7ae" opacity="0.39"/><rect x="660" y="315" width="280" height="4" rx="2" fill="#f9c7ae" opacity="0.30"/><rect x="644" y="330" width="312" height="4" rx="2" fill="#f9c7ae" opacity="0.21"/><path d="M0,318 C300,290 620,352 960,330 S1400,306 1600,336 V400 H0Z" fill="#2f7180"/><path d="M0,366 C380,336 760,392 1120,368 S1480,352 1600,372 V400 H0Z" fill="#174b57"/></svg></div><div class="txt"><h3>South Maui</h3><p>Condos and investment properties from Kīhei to Wailea.</p><span class="go">See the South Maui guide</span></div></a><a class="area" href="central-maui.html"><div class="pic central"><svg class="scene" viewBox="0 0 1600 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0,400 L0,144 L20,121 L40,146 L60,169 L80,187 L100,202 L120,204 L140,193 L160,182 L180,171 L200,161 L220,151 L240,141 L260,155 L280,169 L300,177 L320,160 L340,139 L360,116 L380,103 L400,123 L420,142 L440,160 L460,178 L480,194 L500,208 L520,220 L540,229 L560,236 L580,241 L600,245 L620,249 L640,253 L660,258 L680,264 L700,270 L720,276 L740,281 L760,284 L780,279 L800,272 L820,262 L840,252 L860,240 L880,227 L900,213 L920,197 L940,178 L960,154 L980,166 L1000,191 L1020,210 L1040,225 L1060,236 L1080,245 L1100,252 L1120,248 L1140,244 L1160,241 L1180,237 L1200,233 L1220,226 L1240,218 L1260,207 L1280,194 L1300,180 L1320,166 L1340,154 L1360,168 L1380,182 L1400,196 L1420,208 L1440,219 L1460,228 L1480,234 L1500,239 L1520,242 L1540,245 L1560,249 L1580,253 L1600,258 L1600,400 Z" fill="#b7cfc6"/><path d="M0,400 L0,299 L20,298 L40,297 L60,295 L80,292 L100,287 L120,280 L140,272 L160,264 L180,250 L200,228 L220,203 L240,173 L260,166 L280,202 L300,211 L320,200 L340,187 L360,171 L380,174 L400,185 L420,196 L440,207 L460,218 L480,230 L500,241 L520,252 L540,260 L560,267 L580,272 L600,275 L620,278 L640,281 L660,284 L680,289 L700,294 L720,300 L740,306 L760,310 L780,314 L800,316 L820,316 L840,316 L860,315 L880,315 L900,315 L920,312 L940,311 L960,309 L980,306 L1000,302 L1020,295 L1040,286 L1060,275 L1080,262 L1100,247 L1120,231 L1140,226 L1160,243 L1180,258 L1200,272 L1220,273 L1240,268 L1260,261 L1280,252 L1300,241 L1320,230 L1340,218 L1360,207 L1380,196 L1400,185 L1420,191 L1440,206 L1460,219 L1480,230 L1500,238 L1520,245 L1540,250 L1560,253 L1580,239 L1600,225 L1600,400 Z" fill="#7faa9c"/><path d="M0,400 L0,288 L20,279 L40,270 L60,260 L80,248 L100,234 L120,227 L140,241 L160,253 L180,264 L200,274 L220,270 L240,257 L260,245 L280,230 L300,227 L320,245 L340,261 L360,273 L380,284 L400,292 L420,300 L440,302 L460,295 L480,288 L500,282 L520,276 L540,275 L560,285 L580,294 L600,300 L620,305 L640,309 L660,313 L680,317 L700,322 L720,328 L740,334 L760,334 L780,332 L800,329 L820,324 L840,317 L860,310 L880,302 L900,294 L920,287 L940,280 L960,274 L980,267 L1000,260 L1020,251 L1040,243 L1060,253 L1080,261 L1100,268 L1120,275 L1140,281 L1160,288 L1180,296 L1200,304 L1220,312 L1240,319 L1260,325 L1280,330 L1300,332 L1320,334 L1340,335 L1360,337 L1380,339 L1400,342 L1420,346 L1440,351 L1460,355 L1480,359 L1500,361 L1520,363 L1540,363 L1560,362 L1580,361 L1600,361 L1600,400 Z" fill="#437a70"/><path d="M0,400 L0,395 L20,394 L40,394 L60,394 L80,394 L100,393 L120,391 L140,389 L160,386 L180,382 L200,378 L220,374 L240,371 L260,368 L280,366 L300,364 L320,361 L340,357 L360,352 L380,345 L400,338 L420,330 L440,322 L460,326 L480,333 L500,340 L520,347 L540,354 L560,359 L580,364 L600,368 L620,370 L640,372 L660,374 L680,376 L700,375 L720,372 L740,370 L760,367 L780,365 L800,361 L820,356 L840,350 L860,343 L880,335 L900,327 L920,324 L940,332 L960,338 L980,334 L1000,337 L1020,344 L1040,350 L1060,354 L1080,358 L1100,361 L1120,363 L1140,366 L1160,369 L1180,372 L1200,376 L1220,380 L1240,384 L1260,387 L1280,389 L1300,386 L1320,382 L1340,377 L1360,372 L1380,367 L1400,363 L1420,359 L1440,354 L1460,354 L1480,360 L1500,366 L1520,371 L1540,374 L1560,377 L1580,379 L1600,381 L1600,400 Z" fill="#174b57"/></svg></div><div class="txt"><h3>Central Maui</h3><p>Kahului, Wailuku, and surrounding neighborhoods.</p><span class="go">See the Central Maui guide</span></div></a></div></div></section>
 </main>
+<footer><div class="wrap"><p>Benjamin Finnerty, REALTOR® Salesperson RS-83812, Keller Williams Realty Maui RB-21851 · <a href="tel:+18084819748">808-481-9748</a> · <a href="mailto:benjamin@the808team.com">benjamin@the808team.com</a> · Equal Housing Opportunity</p></div></footer>
 </body>
 </html>
